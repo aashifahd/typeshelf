@@ -83,4 +83,4 @@ Then on GitHub → **Releases**:
 
 **Signing and website:**
 - [ ] Apply to SignPath Foundation.
-- [ ] `cenodigital.com/typeshelf` is live with the download link and a working newsletter sign-up.
+- [ ] `cenodigital.com/tools/typeshelf` is live with the download link and a working newsletter sign-up.

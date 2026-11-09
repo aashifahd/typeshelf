@@ -20,7 +20,7 @@ export function tracked(path: string, campaign: LinkPlace, version?: string): st
 export const links = {
   credit: (v?: string) => tracked('/', 'about', v),
   services: (v?: string) => tracked('/services/', 'services', v),
-  newsletter: (v?: string) => tracked('/typeshelf/#newsletter', 'newsletter', v),
+  newsletter: (v?: string) => tracked('/tools/typeshelf/#newsletter', 'newsletter', v),
   source: () => REPO,
   /** Pre-filled GitHub issue form (field ids match .github/ISSUE_TEMPLATE/bug_report.yml). */
   bugReport: (version: string, windows: string) => {
